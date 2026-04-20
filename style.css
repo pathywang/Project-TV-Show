@@ -117,3 +117,60 @@ a {
     grid-template-columns: 1fr;
   }
 }
+
+.show-card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 16px;
+}
+
+.show-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.show-card h2 {
+  margin-top: 0;
+}
+
+.show-card p {
+  margin: 6px 0;
+  font-size: 14px;
+  color: #444;
+}
+
+#root > div {
+  display: grid;
+  gap: 20px;
+}
+
+input[type="text"],
+input[placeholder="Search shows..."] {
+  width: 100%;
+  height: 40px;
+  margin-bottom: 16px;
+  padding: 8px 12px;
+  font-size: 14px;
+  border: 1px solid #999;
+  border-radius: 6px;
+}
+
+button {
+  margin-bottom: 16px;
+  padding: 8px 14px;
+  font-size: 14px;
+  cursor: pointer;
+  border: 1px solid #777;
+  background: #fff;
+  border-radius: 6px;
+}
+
+button:hover {
+  background: #eee;
+}
